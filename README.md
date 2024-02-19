@@ -1,2 +1,2 @@
 # nalavet_website
-NalaVetSite - Built on render.com
+NalaVetSite - Deployed on render.com
